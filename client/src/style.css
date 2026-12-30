@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; color: #f6efff; font-family: "Shippori Mincho", serif;
+  background: linear-gradient(#0d0b2b, #2b1855 60%, #6b2250) fixed; }
+main { max-width: 760px; margin: auto; padding: 40px 16px; position: relative; }
+h1 { font-size: clamp(2.4rem, 8vw, 4rem); margin: 0; text-shadow: 3px 3px #c4243f; }
+.moon { position: absolute; right: 16px; top: 24px; width: 110px; height: 110px; border-radius: 50%;
+  background: #ffe9b8; box-shadow: 0 0 60px #ffd27a; z-index: -1; opacity: .9; }
+.petal { position: fixed; top: -20px; width: 10px; height: 16px; background: #c9a4ff;
+  border-radius: 80% 0; pointer-events: none; animation: fall linear infinite; }
+@keyframes fall { to { transform: translate(90px, 110vh) rotate(360deg); } }
+form { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 40px;
+  padding: 24px; background: #120e2eee; border: 2px solid #e8536b; box-shadow: 8px 8px 0 #000a; }
+label { display: grid; gap: 6px; }
+input { padding: 10px; font: inherit; color: inherit; background: #ffffff12; border: 0;
+  border-bottom: 2px solid #c9a4ff; color-scheme: dark; }
+input:focus-visible, button:focus-visible { outline: 3px solid #ffd27a; }
+button { font: inherit; font-weight: 800; padding: 12px 18px; border: 0; color: #fff; cursor: pointer;
+  background: #c4243f; clip-path: polygon(6% 0, 100% 0, 94% 100%, 0 100%); }
+.ghost { background: #ffffff22; margin-right: 8px; }
+output { display: block; min-height: 1.5em; margin: 16px 0; color: #ffd27a; }
+section { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+article { padding: 16px; background: #120e2ecc; border-left: 5px solid #c9a4ff; overflow-wrap: anywhere; }
+h2 { margin: 0 0 6px; }
+article div { margin-top: 12px; }
+@media (prefers-reduced-motion: reduce) { .petal { display: none; } }
